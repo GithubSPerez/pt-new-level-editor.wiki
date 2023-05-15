@@ -7,4 +7,4 @@ Variables are necessary for the following objects:
 * Startgate
 * Startgate Treasure
 
-You can read more about them on [[[Warps|internal-ref]]](https://github.com/GithubSPerez/pt-new-level-editor/wiki/Warps)
+You can read more about them on [Warps](https://github.com/GithubSPerez/pt-new-level-editor/wiki/Warps)
