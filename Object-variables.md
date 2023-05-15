@@ -9,4 +9,4 @@ Variables are necessary for the following objects:
 * Startgate
 * Startgate Treasure
 
-You can read more about them on
+You can read more about them on [[Warps|internal-ref]]
