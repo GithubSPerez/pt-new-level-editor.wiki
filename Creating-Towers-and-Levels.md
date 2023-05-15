@@ -2,8 +2,8 @@
 ![image](https://github.com/GithubSPerez/pt-new-level-editor/assets/16352918/016c27d3-a4b1-4c7b-a5fe-5147e6e58c19)
 
 When you create a tower, you'll be prompted to input 2 things:
--folder name: this is the name of the directory where all of your tower files are stored. things like sprites, audio and rooms.
--display name: this is how your tower will show up on the towers list.
+* folder name: this is the name of the directory where all of your tower files are stored. things like sprites, audio and rooms.
+* display name: this is how your tower will show up on the towers list.
 
 To edit a tower you've just created, you need to press the Taunt button and 2 windows will show up:
 
