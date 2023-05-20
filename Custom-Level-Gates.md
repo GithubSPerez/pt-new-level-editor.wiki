@@ -1,3 +1,4 @@
+Read how to add [Custom Sprites](https://github.com/GithubSPerez/pt-new-level-editor/wiki/Custom-Sprites-&-Tilesets) if you haven't.
 ## Level gate Variables
 
 When placing a level gate (obj_startgate) you need to set 3 variables:
