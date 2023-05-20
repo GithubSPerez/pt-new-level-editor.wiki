@@ -7,7 +7,7 @@ Sprites are composed of 2 files:
 * [sprite name].png: this is the sprite's image.
 * [sprite name].ini: this contains all of the sprite's attributes like frames and offsets, although it's not necessary if you just want to add a single image as a sprite.
 
-Sprites with multiple frames are handled as a horizontal strip, you need to specify either the number of frames or the width of ona frame so the sprite gets loaded correctly. That's what the .ini file is for.
+Sprites with multiple frames are handled as a horizontal strip, you need to specify either the number of frames or the width of one frame so the sprite gets loaded correctly. That's what the .ini file is for.
 
 ![pepmaker](https://github.com/GithubSPerez/pt-new-level-editor/assets/16352918/e42207ee-7158-4f2a-8580-6017a992a41b)
 
