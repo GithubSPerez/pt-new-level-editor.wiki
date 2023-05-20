@@ -26,7 +26,7 @@ Sprites with multiple frames are handled as a horizontal strip, you need to spec
 
 *The "images" property and "image_width" property are interchangeable, if you set one you don't need the other.
 
-**If the tileset size is NOT omitted from the .ini file, the sprite will automatically count as a tileset. also, tile sizes that aren't 32x32 are not supported yet.
+**If the tileset size is NOT omitted from the .ini file, the sprite will automatically count as a tileset. Also, tile sizes that aren't 32x32 will automatically get scaled up to fill that space in-game.
 
 Here's some examples of a sprite's .ini file:
 
